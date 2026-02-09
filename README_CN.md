@@ -34,6 +34,7 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=2&section=footer" alt="divider"/>
 </p>
+
 ## 🧭 目录
 
 - [⚡ 亮点概览](#-highlights)
@@ -78,8 +79,7 @@
 - 高精度三维测量与感知
 - 多模态对齐与融合以提升可靠性
 - 面向数字孪生的场景理解
-
----
+</details>
 
 ## 🚆 覆盖的铁路类型
 
@@ -119,8 +119,7 @@
 - 尺度变化（远近导致目标大小不同）
 - 遮挡（植被、设施杂乱遮挡）
 - 背景混淆（城区 vs. 郊野线路）
-
----
+</details>
 
 ## 📷 多模态数据类型
 
@@ -213,7 +212,7 @@ DroneRail/
 **先进轨道交通自主运行全国重点实验室**  
 **北京交通大学**
 
-📬 问题反馈或合作：请通过 GitHub Issues 或邮件联系 **ftmeng@bjtu.edu.cn**
+📬 问题反馈或合作：请通过 GitHub Issues 或邮件联系 **yqin@bjtu.edu.cn**, **ftmeng@bjtu.edu.cn**
 
 ---
 

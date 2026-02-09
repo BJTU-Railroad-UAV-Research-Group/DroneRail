@@ -1,0 +1,56 @@
+DRONERAIL DATASET RESEARCH-ONLY LICENSE
+Version 1.0
+
+Copyright (c) 2026 [Beijing Jiaotong University / Yong Qin]
+All rights reserved.
+
+This license applies to the DroneRail Dataset and any associated annotations, metadata,
+documentation, and materials (collectively, the "Dataset"), unless otherwise stated.
+
+1) PERMITTED USE (RESEARCH-ONLY)
+Permission is hereby granted, free of charge, to any person obtaining a copy of the Dataset
+to use the Dataset solely for non-commercial research and educational purposes, including
+evaluation, benchmarking, and publication of scientific results, subject to the conditions
+below.
+
+2) PROHIBITED USES
+You may NOT, directly or indirectly:
+(a) use the Dataset for any commercial purpose, commercial advantage, or monetary compensation;
+(b) use the Dataset to develop, train, fine-tune, validate, or improve products or services
+    that are offered commercially;
+(c) redistribute, re-host, sublicense, publish, share, sell, rent, lease, transfer, or
+    otherwise make the Dataset (or any substantial portion of it) available to any third party,
+    whether in original or modified form, including via public or private repositories, mirrors,
+    file-sharing services, or data portals;
+(d) use the Dataset in any way that violates applicable laws or regulations, or that infringes
+    privacy, publicity, or other rights of individuals.
+
+3) DERIVATIVES AND RESULTS
+You may publish or share:
+- scientific papers, reports, figures, and aggregate statistics derived from the Dataset; and
+- trained model weights and code, PROVIDED THAT they do not contain or enable reconstruction of
+  the Dataset, and are not used for commercial purposes.
+You must NOT publish any portion of the Dataset itself, including raw data, annotations, frames,
+or point clouds.
+
+4) ATTRIBUTION
+If you use the Dataset in academic work, you must cite the Dataset and related papers as
+specified in the repository documentation.
+
+5) TERMINATION
+Any breach of this license automatically terminates your rights to use the Dataset.
+Upon termination, you must stop using the Dataset and delete all copies in your possession
+or control.
+
+6) DISCLAIMER OF WARRANTY
+THE DATASET IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING
+BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND
+NONINFRINGEMENT.
+
+7) LIMITATION OF LIABILITY
+IN NO EVENT SHALL THE COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY,
+WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION
+WITH THE DATASET OR THE USE OR OTHER DEALINGS IN THE DATASET.
+
+8) COMMERCIAL LICENSE
+For commercial licensing inquiries, please contact: [contact@email.com]

@@ -30,6 +30,7 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=2&section=footer" alt="divider"/>
 </p>
+
 ## 🧭 Table of Contents
 
 - [⚡ Highlights](#-highlights)
@@ -74,8 +75,8 @@
 - High-precision 3D measurement and perception
 - Multi-modal alignment and fusion for reliability
 - Digital-twin-ready scene understanding
+</details>
 
----
 
 ## 🚆 Railway Types Covered
 
@@ -115,8 +116,7 @@ Scene diversity reduces overfitting and improves deployment reliability:
 - Scale changes (far-to-near object sizes)
 - Occlusions (vegetation, infrastructure clutter)
 - Background ambiguity (urban vs. rural tracks)
-
----
+</details>
 
 ## 📷 Multi-Modal Data Types
 
@@ -209,7 +209,7 @@ DroneRail/
 **State Key Laboratory of Advanced Rail Autonomous Operation**  
 **Beijing Jiaotong University**
 
-📬 For issues or collaboration: GitHub Issues or email **ftmeng@bjtu.edu.cn**
+📬 For issues or collaboration: GitHub Issues or email **yqin@bjtu.edu.cn**, **ftmeng@bjtu.edu.cn**
 
 ---
 
