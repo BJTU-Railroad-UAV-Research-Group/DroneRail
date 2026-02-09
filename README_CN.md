@@ -213,7 +213,7 @@ DroneRail/
 **先进轨道交通自主运行全国重点实验室**  
 **北京交通大学**
 
-📬 问题反馈或合作：请通过 GitHub Issues 或邮件联系 **123@bjtu.edu.cn**
+📬 问题反馈或合作：请通过 GitHub Issues 或邮件联系 **ftmeng@bjtu.edu.cn**
 
 ---
 

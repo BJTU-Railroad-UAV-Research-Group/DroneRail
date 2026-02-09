@@ -209,7 +209,7 @@ DroneRail/
 **State Key Laboratory of Advanced Rail Autonomous Operation**  
 **Beijing Jiaotong University**
 
-📬 For issues or collaboration: GitHub Issues or email **123@bjtu.edu.cn**
+📬 For issues or collaboration: GitHub Issues or email **ftmeng@bjtu.edu.cn**
 
 ---
 
