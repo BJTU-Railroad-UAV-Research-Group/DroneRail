@@ -12,9 +12,6 @@
     style="display:block; max-width:800px; width:100%; margin:0 auto;"
   />
 </div>
-
-
-
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=900&center=true&vCenter=true&width=600&lines=无+人+机+巡+检+%7C+多+模+态+%7C+铁+路+基+础+设+施" alt="Typing SVG" />
 </p>
