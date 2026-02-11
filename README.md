@@ -43,7 +43,7 @@
 - [📊 Dataset Scale](#-dataset-scale)
 - [🧠 Research Directions](#-potential-research-directions)
 - [📂 Dataset Organization](#-dataset-organization)
-- [🏞️ Scene Types & Typical Examples](#-scene-types--typical-examples)
+- [🏞️ Scene Types and Typical Examples](#scene-types-and-typical-examples)
 - [📜 Usage & Licensing](#-usage-instructions--licensing)
 - [🏫 Released By](#-released-by)
 - [⭐ Acknowledgements](#-acknowledgements)
@@ -194,7 +194,7 @@ DroneRail/
 
 ---
 
-## 🏞️ Scene Types & Typical Examples
+## 🏞️ Scene Types and Typical Examples
 
 In UAV railroad infrastructure inspection, the type of environment plays a significant role in flight control, data collection, and analysis. Based on the openness of the space, the environments can be categorized into **open spaces**, **semi-enclosed spaces**, and **closed spaces**. Each type of scene presents its own unique challenges and requirements, which are explained below:
 
