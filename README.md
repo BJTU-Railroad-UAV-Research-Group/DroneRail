@@ -43,7 +43,7 @@
 - [📊 Dataset Scale](#-dataset-scale)
 - [🧠 Research Directions](#-potential-research-directions)
 - [📂 Dataset Organization](#-dataset-organization)
-- [🏞️ Scene Types and Typical Examples](#scene-types-and-typical-examples)
+- [🏞️ Scene Types and Typical Examples](#-scene-types-and-typical-examples)
 - [📜 Usage & Licensing](#-usage-instructions--licensing)
 - [🏫 Released By](#-released-by)
 - [⭐ Acknowledgements](#-acknowledgements)
