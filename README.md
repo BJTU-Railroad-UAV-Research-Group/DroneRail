@@ -43,6 +43,7 @@
 - [📊 Dataset Scale](#-dataset-scale)
 - [🧠 Research Directions](#-potential-research-directions)
 - [📂 Dataset Organization](#-dataset-organization)
+- [🏞️ Scene Types & Typical Examples](#-scene-types--typical-examples)
 - [📜 Usage & Licensing](#-usage-instructions--licensing)
 - [🏫 Released By](#-released-by)
 - [⭐ Acknowledgements](#-acknowledgements)
@@ -192,6 +193,62 @@ DroneRail/
 ```
 
 ---
+
+## 🏞️ Scene Types & Typical Examples
+
+In UAV railroad infrastructure inspection, the type of environment plays a significant role in flight control, data collection, and analysis. Based on the openness of the space, the environments can be categorized into **open spaces**, **semi-enclosed spaces**, and **closed spaces**. Each type of scene presents its own unique challenges and requirements, which are explained below:
+
+### 1️⃣ **Open Spaces**
+
+Open spaces refer to areas with minimal obstacles, such as railway tracks, roads, or open bridges. These environments allow UAVs to fly freely with open paths, making them suitable for basic monitoring and inspection tasks.
+
+*Example:* 
+
+<img src="./Datasets/samples/1-ENG.png" alt="1" style="zoom:50%;" />
+
+**Features:**
+
+- Minimal obstructions, allowing free UAV navigation.
+- UAVs can easily plan their flight paths.
+- Suitable for basic monitoring and inspection tasks.
+
+------
+
+### 2️⃣ **Semi-Enclosed Spaces**
+
+Semi-enclosed spaces are areas with moderate obstacles, such as beneath railway bridges or around certain track infrastructures. These environments require enhanced UAV control due to the potential interference from structures and other objects, making more precise navigation necessary.
+
+*Example:* 
+
+<img src="./Datasets/samples/2-ENG.png" alt="1" style="zoom:50%;" />
+
+**Features:**
+
+- Presence of structural obstacles, such as bridge supports.
+- Requires more precise flight control.
+- Suitable for detailed structural inspections.
+
+------
+
+### 3️⃣ **Closed Spaces**
+
+Closed spaces, such as tunnels and underground stations, present the greatest challenges to UAVs due to restricted flight paths, limited lighting, and challenging environmental conditions. These spaces require advanced UAV capabilities for navigation and environmental adaptation.
+
+*Example: interior of tunnel*
+
+<img src="./Datasets/samples/3-ENG.png" alt="1" style="zoom:50%;" />
+
+*Example: underground station*
+
+<img src="./Datasets/samples/4-ENG.png" alt="1" style="zoom:50%;" />
+
+**Features:**
+
+- Severely restricted flight paths and confined spaces.
+- Low light and possibly high-density environmental data.
+- Critical for safety checks in confined environments.
+
+------
 
 ## 📜 Usage Instructions & Licensing
 
