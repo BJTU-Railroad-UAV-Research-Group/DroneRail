@@ -172,7 +172,7 @@ Scene diversity reduces overfitting and improves deployment reliability:
 ## 📂 Dataset Organization
 
 ```text
-DroneRail/
+Datasets/
 ├── images/
 │   ├── scene1/
 │   │   ├── annotations/
